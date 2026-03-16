@@ -1,0 +1,12 @@
+1715015921931	geckodriver	INFO	Listening on 127.0.0.1:50528
+1715015922433	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" MOZ_NO_REMOTE="1" "/Use ... s" "localhost" "-foreground" "-no-remote" "-profile" "/var/folders/ps/2f7x24l133g55vbk9p3b423c0000gn/T/rust_mozprofileX0yuwM"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1715015924049	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-remote-allow-hosts"
+1715015924637	Marionette	INFO	Listening on port 50539
+Read port: 50539
+WebDriver BiDi listening on ws://127.0.0.1:50529
+1715015924759	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+DevTools listening on ws://127.0.0.1:50529/devtools/browser/32760e7c-2c43-4b1d-867e-39e134b7d07d
+1715015931155	Marionette	INFO	Stopped listening on port 50539
